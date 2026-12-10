@@ -1,0 +1,3 @@
+name: permissions
+description: A minimal Go Pulumi program that creates a Formal permission
+runtime: go
